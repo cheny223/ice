@@ -1,0 +1,17 @@
+[
+    {
+      "username": "valid_user",
+      "password": "correct_password",
+      "expected": "success"
+    },
+    {
+      "username": "invalid_user",
+      "password": "wrong_password",
+      "expected": "error"
+    },
+    {
+      "username": "locked_user",
+      "password": "any_password",
+      "expected": "locked"
+    }
+  ]

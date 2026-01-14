@@ -1,0 +1,11 @@
+devices:
+  A920Pro:
+    platformName: Android
+    platformVersion: "5.1.1"
+    deviceName: "A920Pro"
+    automationName: UiAutomator2
+    udid: "emulator-5554"
+#    avd: "Pixel_6_API_33"
+    orientation: "PORTRAIT"
+
+  # 添加更多设备配置...

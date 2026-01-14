@@ -1,0 +1,13 @@
+default_user:
+  username: "standard_user"
+  password: "secret_sauce"
+
+admin_user:
+  username: "admin"
+  password: "admin123"
+  role: "administrator"
+
+test_config:
+  timeout: 30
+  retry_count: 3
+  base_url: "https://app.example.com"

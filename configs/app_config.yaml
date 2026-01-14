@@ -1,0 +1,13 @@
+# 应用配置
+app:
+  package: com.pax.us.pay.std.bluefin.p2pe
+  activity: com.pax.pay.ui.SplashActivity
+#  apk_path: /path/to/app.apk
+  no_reset: true
+  full_reset: false
+
+# 等待策略
+waits:
+  implicit_wait: 10
+  explicit_wait: 15
+  polling_interval: 0.5
